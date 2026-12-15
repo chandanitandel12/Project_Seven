@@ -1,0 +1,33 @@
+{
+  "dataset_rows": 7613,
+  "train_rows": 6090,
+  "test_rows": 1523,
+  "class_counts": {
+    "0": 4342,
+    "1": 3271
+  },
+  "missing_keyword": 61,
+  "missing_location": 2534,
+  "cv_accuracy": 0.7944170771756979,
+  "best_params": {
+    "clf__C": 2,
+    "clf__class_weight": null
+  },
+  "accuracy": 0.8122127380170716,
+  "precision_disaster": 0.8250883392226148,
+  "recall_disaster": 0.7140672782874617,
+  "f1_disaster": 0.7655737704918033,
+  "roc_auc": 0.8677563581465568,
+  "confusion_matrix": [
+    [
+      770,
+      99
+    ],
+    [
+      187,
+      467
+    ]
+  ],
+  "split_seed": 2026,
+  "duplicate_rows": 0
+}
